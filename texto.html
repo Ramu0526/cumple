@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ramus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedores">
+        <div class="contenedor" id="contenedor1">
+            <h3>Feliz</h3>
+            <button class="boton" onclick="mostrarInfo(1)">Carta 1</button>
+            <div class="info" id="info1">
+                <p>Querida
+                </p>
+                <p>Espero que al leer estas palabras encuentres una sonrisa en tu rostro, porque esa es mi única intención al escribirlas.
+                </p>
+                <p>No sé si te lo esperabas, pero hoy, en un día tan especial como tu cumpleaños, no pude evitar pensar en ti y en la persona maravillosa que eres
+                </p>
+                <p>Recuerdo el cumpleaños que celebramos juntos, llenos de risas y de momentos que, aunque ya forman parte del pasado, guardo con mucho cariño.
+                </p>
+                <button class="boton boton-cancelar" onclick="ocultarInfo()">Volver</button>
+            </div>
+        </div>
+
+        <div class="contenedor" id="contenedor2" >
+            <h3>cumpleaños</h3>
+            <button class="boton" onclick="mostrarInfo(2)">Carta 2</button>
+            <div class="info" id="info2">
+                <p>Hoy cumples 19 años, una edad increíblemente especial. A esta edad, el mundo se siente como un lienzo en blanco esperando a ser pintado por tus sueños y tus pasiones.
+                </p>
+                <p>Sé que tienes una fuerza y una determinación increíbles, y no dudo ni por un segundo que vas a conseguir todo lo que te propongas.
+                </p>
+                <p>Me llena de una felicidad genuina ver cómo sigues adelante, creciendo y convirtiéndote en la mujer brillante que siempre supe que serías.
+                </p>
+                <button class="boton boton-cancelar" onclick="ocultarInfo()">Volver</button>
+            </div>
+        </div>
+
+        <div class="contenedor" id="contenedor3">
+            <h3>my</h3>
+            <button class="boton" onclick="mostrarInfo(3)">Carta 3</button>
+            <div class="info" id="info3">
+                <p>A pesar de que nuestros caminos se separaron y ahora la distancia nos mantiene alejados, quiero que sepas que siempre celebro tus victorias en silencio. Me alegra verte feliz, verte perseguir tus metas y verte disfrutar de la vida.  
+                </p>
+                <p>Te mereces toda la alegría del mundo, todos los éxitos y toda la felicidad que puedas imaginar. Nuestra historia fue hermosa en mi vida y me enseñó mucho sobre el amor.
+                </p>
+                <p>Por eso, y por todo lo que compartimos, te deseo lo mejor de lo mejor en este nuevo año de vida.
+                </p>
+                <button class="boton boton-cancelar" onclick="ocultarInfo()">Volver</button>
+            </div>
+        </div>
+
+        <div class="contenedor" id="contenedor4">
+            <h3>querida<3</h3>
+            <button class="boton" onclick="mostrarInfo(4)">Carta 4</button>
+            <div class="info" id="info4">
+                <p>No hay nada que me haga más feliz que saber que estás bien. Que tu vida esté llena de momentos inolvidables, de personas que te valoren y de aventuras que te llenen el alma.
+                </p>
+                <p>Que sigas siendo esa persona con un corazón tan grande y una risa tan contagiosa.
+                </p>
+                <p>Con mucho cariño y los mejores deseos, te mando un abrazo enorme. ¡Feliz cumpleaños, my Nani,querida y lia <3!
+                </p>
+                <button class="boton boton-cancelar" onclick="ocultarInfo()">Volver</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function mostrarInfo(num) {
+            const contenedores = document.getElementsByClassName('contenedor');
+            for (let contenedor of contenedores) {
+                contenedor.style.display = 'none';
+            }
+
+            const contenedorSeleccionado = document.getElementById('contenedor' + num);
+            contenedorSeleccionado.style.display = 'block';
+
+            document.getElementById('info' + num).style.display = 'block';
+
+            const botonMostrar = contenedorSeleccionado.querySelector('.boton');
+            botonMostrar.innerText = 'Holis';
+        }
+
+        function ocultarInfo() {
+            const contenedores = document.getElementsByClassName('contenedor');
+            for (let contenedor of contenedores) {
+                contenedor.style.display = 'block';
+            }
+
+            const infos = document.getElementsByClassName('info');
+            for (let info of infos) {
+                info.style.display = 'none';
+            }
+
+            const titulos = document.getElementsByTagName('h3');
+            for (let titulo of titulos) {
+                titulo.style.color = black;
+            }
+        }
+    </script>
+
